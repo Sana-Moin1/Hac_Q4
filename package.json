@@ -1,0 +1,1 @@
+{"scripts":{"dev":"next dev","build":"next build","start":"next start"},"dependencies":{"bcryptjs":"^3.0.3","jsonwebtoken":"^9.0.3","next":"^16.1.1","react":"^19.2.3","react-dom":"^19.2.3"},"name":"hackathon_book_q4","version":"1.0.0","description":"","main":"index.js","keywords":[],"author":"","license":"ISC"}
